@@ -8,6 +8,9 @@ const config: NextConfig = {
 	compiler: {
 		removeConsole: { exclude: ["error"] },
 	},
+	experimental: {
+		agentUpgrade: "security",
+	},
 };
 
 export default config;
