@@ -23,6 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 			priority: 0.5,
 		},
 		{
+			url: "https://animusproject.org/delete-account",
+			lastModified: new Date(),
+			changeFrequency: "monthly",
+			priority: 0.5,
+		},
+		{
 			url: "https://animusproject.org/changelog",
 			lastModified: new Date(),
 			changeFrequency: "weekly",

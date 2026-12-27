@@ -54,6 +54,13 @@ export default function Footer(_props?: any) {
 					>
 						Terms of Service
 					</a>
+					<span className="text-black/30 dark:text-white/30">·</span>
+					<a
+						href="/delete-account"
+						className="text-black/75 hover:text-black dark:text-white/75 dark:hover:text-white transition-colors"
+					>
+						Delete Account
+					</a>
 				</motion.div>
 
 				{/* Centered social links row with Coming Soon */}

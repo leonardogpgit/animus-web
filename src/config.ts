@@ -63,4 +63,5 @@ export const suiteLinks = [
 export const legalLinks = [
 	{ href: "/privacy", label: "Privacy Policy" },
 	{ href: "/terms", label: "Terms of Service" },
+	{ href: "/delete-account", label: "Delete Account" },
 ] as const;
